@@ -48,7 +48,16 @@ ML-Capstone-Project/
    jupyter notebook
    ```
 3. Run `notebooks/Stroke_Prediction_Real.ipynb` and `notebooks/Telco_Churn_Prediction.ipynb`.
-   *(If running on Google Colab, upload the CSV from `data/` and update `DATA_PATH` to `/content/<filename>.csv` as noted in the first code cell.)*
+   The notebooks move to the project root automatically, read the CSVs from `data/`, and save plots to `results/`.
+
+### Run on Google Colab
+
+Open directly from this repository (no upload needed — the notebook reads the CSV from GitHub when it is not found locally):
+
+- **Stroke Prediction:** [Open in Colab](https://colab.research.google.com/github/mdiaad03-cloud/ML-Project/blob/main/notebooks/Stroke_Prediction_Real.ipynb)
+- **Telco Customer Churn:** [Open in Colab](https://colab.research.google.com/github/mdiaad03-cloud/ML-Project/blob/main/notebooks/Telco_Churn_Prediction.ipynb)
+
+Then choose **Runtime → Run all**.
 
 ---
 
